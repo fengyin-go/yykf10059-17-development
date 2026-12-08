@@ -1,0 +1,354 @@
+/* 日报核对包模块共享样式（由 ReconView 引入，全局生效） */
+.recon-page {
+  --recon-green: #175849;
+  --recon-green-soft: #e6ede7;
+  --recon-amber: #ab6e29;
+  --recon-red: #b42318;
+  --recon-blue: #1f6feb;
+  --recon-border: #cfdbd5;
+}
+
+.recon-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0 16px;
+  flex-wrap: wrap;
+}
+.recon-tab {
+  min-height: 42px;
+  padding: 8px 22px;
+  border-radius: 999px;
+  border: 1px solid var(--recon-border);
+  background: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: #344e40;
+}
+.recon-tab.active {
+  background: var(--recon-green);
+  border-color: var(--recon-green);
+  color: #fff;
+  box-shadow: 0 6px 16px rgb(23 88 73 / 18%);
+}
+.recon-tab .tab-sub {
+  display: block;
+  font-size: 11px;
+  font-weight: 400;
+  opacity: 0.78;
+}
+
+.recon-card {
+  background: #fff;
+  border: 1px solid var(--recon-border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 2px rgb(25 46 39 / 4%);
+}
+.recon-card > h3 {
+  margin: 0 0 4px;
+  font-size: 17px;
+  color: #192e27;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.recon-card .card-hint {
+  margin: 0 0 12px;
+  color: #50665e;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.recon-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.recon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 10px 0;
+}
+.recon-kv {
+  background: #f4f8f5;
+  border: 1px solid #dde8e1;
+  border-radius: 8px;
+  padding: 8px 12px;
+  min-width: 0;
+}
+.recon-kv .k {
+  display: block;
+  font-size: 12px;
+  color: #50665e;
+}
+.recon-kv .v {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: #192e27;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.file-glyph {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #175849;
+  background: #dce9cc;
+  border: 1px solid #b9d0ae;
+  border-radius: 4px;
+  padding: 1px 5px;
+  margin-right: 4px;
+  vertical-align: 1px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.badge-original { background: #e8f0fe; color: #174ea6; border-color: #c2d7fc; }
+.badge-supplement { background: #fef3e2; color: #8a4b0f; border-color: #f5d9a8; }
+.badge-late { background: #f3e8ff; color: #6b21a8; border-color: #e2cffb; }
+.badge-ok { background: #e7f6ec; color: #166534; border-color: #b7e4c7; }
+.badge-warn { background: #fff7ed; color: #9a3412; border-color: #fed7aa; }
+.badge-bad { background: #fdecec; color: #991b1b; border-color: #f5c2c2; }
+.badge-muted { background: #eef2f0; color: #475569; border-color: #d8e0db; }
+
+.recon-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--recon-border);
+  border-radius: 10px;
+  background: #fff;
+}
+.recon-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.recon-table th {
+  background: #e6ede7;
+  color: #344e40;
+  text-align: left;
+  padding: 9px 10px;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--recon-border);
+}
+.recon-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid #edf2ee;
+  vertical-align: top;
+}
+.recon-table tr:last-child td { border-bottom: 0; }
+.recon-table tr.highlight-row td { background: #fff4d6; }
+.recon-table .num { font-variant-numeric: tabular-nums; font-weight: 700; }
+.recon-table .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12px; }
+
+.recon-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.recon-btn {
+  min-height: 38px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--recon-border);
+  background: #fff;
+  color: #192e27;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.recon-btn:hover { border-color: var(--recon-green); color: var(--recon-green); }
+.recon-btn.primary { background: var(--recon-green); border-color: var(--recon-green); color: #fff; }
+.recon-btn.primary:hover { background: #104438; color: #fff; }
+.recon-btn.amber { background: #fff7ed; border-color: #f0c28a; color: #8a4b0f; }
+.recon-btn.danger { background: #fef2f2; border-color: #f3b8b8; color: #991b1b; }
+.recon-btn.small { min-height: 30px; padding: 4px 10px; font-size: 12px; }
+.recon-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.recon-link-btn {
+  border: 0;
+  background: none;
+  color: var(--recon-green);
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.recon-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px 12px;
+}
+.recon-field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #50665e; }
+.recon-field input,
+.recon-field select,
+.recon-field textarea {
+  font: inherit;
+  color: #192e27;
+  border: 1px solid #9eafa4;
+  border-radius: 7px;
+  padding: 8px 9px;
+  background: #fff;
+  width: 100%;
+}
+.recon-field textarea { min-height: 64px; resize: vertical; }
+
+.recon-notice {
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 10px 0;
+  border: 1px solid;
+}
+.recon-notice.info { background: #f0f7f3; border-color: #cfe2d6; color: #235041; }
+.recon-notice.ok { background: #e7f6ec; border-color: #b7e4c7; color: #166534; }
+.recon-notice.warn { background: #fff7ed; border-color: #f5d9a8; color: #8a4b0f; }
+.recon-notice.error { background: #fdecec; border-color: #f5c2c2; color: #991b1b; }
+
+.recon-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  z-index: 60;
+  max-width: min(680px, 92vw);
+  background: #173c32;
+  color: #f0f7f3;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  box-shadow: 0 14px 40px rgb(0 0 0 / 28%);
+}
+.recon-toast.error { background: #7f1d1d; }
+
+.recon-progress {
+  height: 8px;
+  border-radius: 999px;
+  background: #e6ede7;
+  overflow: hidden;
+  margin: 8px 0;
+}
+.recon-progress > i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #2f7a63, #708c70);
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+.recon-stage-log {
+  font-family: ui-monospace, "IBM Plex Mono", monospace;
+  font-size: 11.5px;
+  color: #344e40;
+  background: #f4f8f5;
+  border: 1px solid #dde8e1;
+  border-radius: 8px;
+  padding: 8px 10px;
+  max-height: 150px;
+  overflow-y: auto;
+  margin: 6px 0 0;
+  white-space: pre-wrap;
+  line-height: 1.7;
+}
+
+.recon-item-card {
+  border: 1px solid var(--recon-border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  background: #fff;
+}
+.recon-item-card.is-claimed { border-color: #b7e4c7; background: #f6fbf7; }
+.recon-item-card.is-late { border-style: dashed; border-color: #d8b4fe; }
+.recon-item-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.recon-item-title { font-size: 15px; font-weight: 700; margin: 0; }
+.recon-evidence {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 6px 14px;
+  margin: 10px 0;
+  font-size: 12.5px;
+  color: #33483f;
+}
+.recon-evidence b { color: #192e27; }
+.recon-claim-box {
+  margin-top: 10px;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #e7f6ec;
+  border: 1px solid #b7e4c7;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.recon-source-ref {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #50665e;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.recon-modal .modal { width: min(1080px, 100%); }
+.recon-modal h3.modal-title { margin: 0 0 4px; font-size: 20px; }
+.recon-modal .modal-section { margin-top: 18px; }
+.recon-modal .modal-section > h4 { margin: 0 0 8px; font-size: 15px; color: #175849; }
+
+.recon-diff-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+.recon-diff-col {
+  border: 1px solid var(--recon-border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #fbfdfc;
+}
+.recon-diff-col h5 { margin: 0 0 8px; font-size: 13px; }
+.recon-diff-entry { font-size: 12.5px; padding: 8px 0; border-bottom: 1px dashed #dde8e1; line-height: 1.6; }
+.recon-diff-entry:last-child { border-bottom: 0; }
+
+.recon-file-input {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.recon-file-input input[type="file"] { display: none; }
+
+.recon-toast-wrap { position: fixed; inset: auto 0 24px 0; display: flex; justify-content: center; z-index: 80; pointer-events: none; }
+
+@media (max-width: 720px) {
+  .recon-card { padding: 13px 12px; }
+  .recon-modal .modal { padding: 14px; }
+}

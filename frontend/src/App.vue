@@ -9,6 +9,9 @@
         <RouterLink to="/dashboard" class="nav-item nav-highlight">
           巡检看板
         </RouterLink>
+        <RouterLink to="/recon" class="nav-item nav-highlight" data-testid="nav-recon">
+          日报核对包
+        </RouterLink>
         <RouterLink v-for="item in navModules" :key="item.path" :to="item.path" class="nav-item">
           {{ item.label }}
         </RouterLink>
@@ -58,6 +61,7 @@ const navModules = [
   { label: "日志复核", path: "/review" },
   { label: "巡检日报", path: "/report" },
   { label: "班次交接", path: "/handover" },
+  { label: "复测清单", path: "/recheck" },
   { label: "告警推送", path: "/alert" },
   { label: "巡检汇总", path: "/bundle" },
 ]

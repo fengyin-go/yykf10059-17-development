@@ -16,6 +16,7 @@ import * as draft from './draft'
 import * as review from './review'
 import * as report from './report'
 import * as handover from './handover'
+import * as recheck from './recheck'
 import * as alert from './alert'
 import * as bundle from './bundle'
 
@@ -38,6 +39,7 @@ const DOMAINS = {
   review,
   report,
   handover,
+  recheck,
   alert,
   bundle,
 }

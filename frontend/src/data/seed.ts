@@ -1,4 +1,5 @@
 import type { EntryRow } from './types'
+import { RECON_RECHECK_SEED } from '@/recon/seed'
 
 // 示例数据：首次打开时播种，之后浏览器里的改动优先，重置才会回到这份。
 export const SEED_ROWS: Record<string, EntryRow[]> = {
@@ -882,4 +883,6 @@ export const SEED_ROWS: Record<string, EntryRow[]> = {
       "附注": "巡检汇总样例3"
     }
   ],
+  // 复测清单：由日报核对包两次签发结果回写，含一条接班复测人已领取的领单
+  "recheck": RECON_RECHECK_SEED,
 }
